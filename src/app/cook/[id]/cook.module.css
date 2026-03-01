@@ -1,0 +1,502 @@
+.wrapper {
+  position: fixed;
+  inset: 0;
+  background: var(--charcoal);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Progress bar */
+.progressBar {
+  height: 3px;
+  background: rgba(250, 247, 242, 0.1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--copper);
+  transition: width 0.4s ease;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  flex-shrink: 0;
+}
+
+.exitButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(250, 247, 242, 0.08);
+  color: var(--cream);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.exitButton:hover {
+  background: rgba(250, 247, 242, 0.15);
+}
+
+.recipeName {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--cream);
+  text-align: center;
+  flex: 1;
+  padding: 0 12px;
+}
+
+.stepCounter {
+  font-size: 14px;
+  color: var(--stone-light);
+  min-width: 40px;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Step Area */
+.stepArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 28px;
+  text-align: center;
+  overflow-y: auto;
+}
+
+.stepLabel {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--copper);
+  margin-bottom: 16px;
+}
+
+.stepText {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--cream);
+  max-width: 400px;
+  animation: fadeUp 0.4s ease;
+}
+
+/* Assistant Bubble */
+.assistantBubble {
+  margin-top: 28px;
+  padding: 16px 20px;
+  background: rgba(250, 247, 242, 0.06);
+  border: 1px solid rgba(250, 247, 242, 0.1);
+  border-radius: var(--radius);
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  animation: fadeUp 0.3s ease;
+}
+
+.assistantEmoji {
+  font-size: 24px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.assistantText {
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(250, 247, 242, 0.85);
+}
+
+/* Chef Picker */
+.chefPicker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.chefOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s;
+}
+
+.chefOption:hover {
+  transform: scale(1.05);
+}
+
+.chefAvatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  opacity: 0.5;
+}
+
+.chefActive .chefAvatar {
+  border-color: var(--copper);
+  box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.3);
+  opacity: 1;
+}
+
+.chefName {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--stone);
+  transition: color 0.2s;
+}
+
+.chefActive .chefName {
+  color: var(--cream);
+}
+
+/* Status Bar */
+.statusBar {
+  text-align: center;
+  padding: 8px 20px;
+  flex-shrink: 0;
+}
+
+.statusText {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--copper-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--copper-light);
+  animation: pulse 1.5s ease infinite;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 20px 12px;
+  flex-shrink: 0;
+}
+
+.navButton {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(250, 247, 242, 0.08);
+  color: var(--cream);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.navButton:hover:not(:disabled) {
+  background: rgba(250, 247, 242, 0.15);
+}
+
+.doneButton {
+  background: var(--sage);
+  color: white;
+}
+
+.doneButton:hover:not(:disabled) {
+  background: #6b8f6b;
+}
+
+/* Mic Button */
+.micWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.micButton {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--copper);
+  color: white;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, transform 0.1s;
+  position: relative;
+  z-index: 2;
+}
+
+.micButton:hover:not(:disabled) {
+  background: var(--copper-light);
+}
+
+.micButton:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.micListening {
+  background: #c0392b;
+}
+
+.micListening:hover:not(:disabled) {
+  background: #d44637;
+}
+
+.pulseRing {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #c0392b;
+  animation: pulse 1.5s ease infinite;
+  z-index: 1;
+}
+
+/* Hint */
+.hint {
+  text-align: center;
+  padding: 8px 20px 24px;
+  padding-bottom: max(24px, env(safe-area-inset-bottom));
+  flex-shrink: 0;
+}
+
+.hintText {
+  font-size: 13px;
+  color: var(--stone);
+}
+
+/* Done Screen */
+.doneScreen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 28px;
+  text-align: center;
+  animation: fadeUp 0.5s ease;
+}
+
+.doneEmoji {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.doneTitle {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: 6px;
+}
+
+.doneRecipe {
+  font-size: 16px;
+  color: var(--stone-light);
+  margin-bottom: 32px;
+}
+
+.updatesCard {
+  background: rgba(250, 247, 242, 0.06);
+  border: 1px solid rgba(250, 247, 242, 0.1);
+  border-radius: var(--radius);
+  padding: 20px;
+  width: 100%;
+  max-width: 360px;
+  margin-bottom: 28px;
+}
+
+.updatesTitle {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--stone-light);
+  margin-bottom: 12px;
+}
+
+.updatesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.updateItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.updateName {
+  color: var(--cream);
+  text-transform: capitalize;
+}
+
+.updateStatus {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.updateOk {
+  background: rgba(90, 122, 90, 0.2);
+  color: #8cb88c;
+}
+
+.updateLow {
+  background: rgba(232, 132, 90, 0.2);
+  color: var(--copper-light);
+}
+
+.updateDepleted {
+  background: rgba(250, 247, 242, 0.08);
+  color: var(--stone-light);
+}
+
+.backToPantry {
+  padding: 14px 32px;
+  border-radius: var(--radius-sm);
+  background: var(--copper);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.backToPantry:hover {
+  background: var(--copper-light);
+}
+
+/* Tap to Start */
+.tapToStart {
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 28, 26, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  z-index: 50;
+  border-radius: inherit;
+  animation: fadeIn 0.3s ease;
+}
+
+.tapIcon {
+  font-size: 48px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.tapChefAvatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--copper);
+  box-shadow: 0 0 0 5px rgba(196, 98, 45, 0.2), 0 8px 32px rgba(0, 0, 0, 0.4);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.tapChefSwitch {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.tapChefBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  background: rgba(250, 247, 242, 0.08);
+  border: 1px solid rgba(250, 247, 242, 0.1);
+  color: var(--stone);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tapChefBtn:hover {
+  background: rgba(250, 247, 242, 0.12);
+}
+
+.tapChefBtnActive {
+  background: rgba(196, 98, 45, 0.15);
+  border-color: var(--copper);
+  color: var(--cream);
+}
+
+.tapChefMini {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+.tapLabel {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--cream);
+  font-weight: 600;
+}
+
+.tapSub {
+  font-size: 14px;
+  color: var(--stone-light);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

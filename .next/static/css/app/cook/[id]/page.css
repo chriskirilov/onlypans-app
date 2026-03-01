@@ -1,0 +1,506 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/app/cook/[id]/cook.module.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************/
+.cook_wrapper__OxbSm {
+  position: fixed;
+  inset: 0;
+  background: var(--charcoal);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Progress bar */
+.cook_progressBar__ln7ms {
+  height: 3px;
+  background: rgba(250, 247, 242, 0.1);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.cook_progressFill__vkwi6 {
+  height: 100%;
+  background: var(--copper);
+  transition: width 0.4s ease;
+}
+
+/* Header */
+.cook_header__KPDLA {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  flex-shrink: 0;
+}
+
+.cook_exitButton__0eZGO {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(250, 247, 242, 0.08);
+  color: var(--cream);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.cook_exitButton__0eZGO:hover {
+  background: rgba(250, 247, 242, 0.15);
+}
+
+.cook_recipeName__sRX_n {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--cream);
+  text-align: center;
+  flex: 1 1;
+  padding: 0 12px;
+}
+
+.cook_stepCounter__dU5ze {
+  font-size: 14px;
+  color: var(--stone-light);
+  min-width: 40px;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Step Area */
+.cook_stepArea__ACcSf {
+  flex: 1 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 28px;
+  text-align: center;
+  overflow-y: auto;
+}
+
+.cook_stepLabel__tSWJQ {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--copper);
+  margin-bottom: 16px;
+}
+
+.cook_stepText__YiklO {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--cream);
+  max-width: 400px;
+  animation: cook_fadeUp__l6Ze6 0.4s ease;
+}
+
+/* Assistant Bubble */
+.cook_assistantBubble__Oi4w6 {
+  margin-top: 28px;
+  padding: 16px 20px;
+  background: rgba(250, 247, 242, 0.06);
+  border: 1px solid rgba(250, 247, 242, 0.1);
+  border-radius: var(--radius);
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  animation: cook_fadeUp__l6Ze6 0.3s ease;
+}
+
+.cook_assistantEmoji__dmr5B {
+  font-size: 24px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.cook_assistantText___3h8K {
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(250, 247, 242, 0.85);
+}
+
+/* Chef Picker */
+.cook_chefPicker__wCr3P {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.cook_chefOption__BHtEX {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s;
+}
+
+.cook_chefOption__BHtEX:hover {
+  transform: scale(1.05);
+}
+
+.cook_chefAvatar__vgenM {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid transparent;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  opacity: 0.5;
+}
+
+.cook_chefActive__k0lZH .cook_chefAvatar__vgenM {
+  border-color: var(--copper);
+  box-shadow: 0 0 0 3px rgba(196, 98, 45, 0.3);
+  opacity: 1;
+}
+
+.cook_chefName__k_jPW {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--stone);
+  transition: color 0.2s;
+}
+
+.cook_chefActive__k0lZH .cook_chefName__k_jPW {
+  color: var(--cream);
+}
+
+/* Status Bar */
+.cook_statusBar__hYXVx {
+  text-align: center;
+  padding: 8px 20px;
+  flex-shrink: 0;
+}
+
+.cook_statusText__8DerM {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--copper-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.cook_statusDot__oPxtj {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--copper-light);
+  animation: cook_pulse__by0xZ 1.5s ease infinite;
+}
+
+/* Controls */
+.cook_controls__85tSR {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 20px 12px;
+  flex-shrink: 0;
+}
+
+.cook_navButton__MMGuw {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(250, 247, 242, 0.08);
+  color: var(--cream);
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.cook_navButton__MMGuw:hover:not(:disabled) {
+  background: rgba(250, 247, 242, 0.15);
+}
+
+.cook_doneButton__Q6hqS {
+  background: var(--sage);
+  color: white;
+}
+
+.cook_doneButton__Q6hqS:hover:not(:disabled) {
+  background: #6b8f6b;
+}
+
+/* Mic Button */
+.cook_micWrapper__5exvF {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cook_micButton__YCwPD {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--copper);
+  color: white;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s, transform 0.1s;
+  position: relative;
+  z-index: 2;
+}
+
+.cook_micButton__YCwPD:hover:not(:disabled) {
+  background: var(--copper-light);
+}
+
+.cook_micButton__YCwPD:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.cook_micListening__OiaXX {
+  background: #c0392b;
+}
+
+.cook_micListening__OiaXX:hover:not(:disabled) {
+  background: #d44637;
+}
+
+.cook_pulseRing__pbKzK {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid #c0392b;
+  animation: cook_pulse__by0xZ 1.5s ease infinite;
+  z-index: 1;
+}
+
+/* Hint */
+.cook_hint__7Jha1 {
+  text-align: center;
+  padding: 8px 20px 24px;
+  padding-bottom: max(24px, env(safe-area-inset-bottom));
+  flex-shrink: 0;
+}
+
+.cook_hintText__IPxQ_ {
+  font-size: 13px;
+  color: var(--stone);
+}
+
+/* Done Screen */
+.cook_doneScreen__vLMEU {
+  flex: 1 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 28px;
+  text-align: center;
+  animation: cook_fadeUp__l6Ze6 0.5s ease;
+}
+
+.cook_doneEmoji__rFAM7 {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.cook_doneTitle__uyqCR {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--cream);
+  margin-bottom: 6px;
+}
+
+.cook_doneRecipe__ZmDNk {
+  font-size: 16px;
+  color: var(--stone-light);
+  margin-bottom: 32px;
+}
+
+.cook_updatesCard__y8qqT {
+  background: rgba(250, 247, 242, 0.06);
+  border: 1px solid rgba(250, 247, 242, 0.1);
+  border-radius: var(--radius);
+  padding: 20px;
+  width: 100%;
+  max-width: 360px;
+  margin-bottom: 28px;
+}
+
+.cook_updatesTitle__kq7Tr {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--stone-light);
+  margin-bottom: 12px;
+}
+
+.cook_updatesList__zJhTv {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cook_updateItem__awX8o {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.cook_updateName__DCkYp {
+  color: var(--cream);
+  text-transform: capitalize;
+}
+
+.cook_updateStatus__47Bcl {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+.cook_updateOk__8jNf7 {
+  background: rgba(90, 122, 90, 0.2);
+  color: #8cb88c;
+}
+
+.cook_updateLow__B0RnW {
+  background: rgba(232, 132, 90, 0.2);
+  color: var(--copper-light);
+}
+
+.cook_updateDepleted__06mUT {
+  background: rgba(250, 247, 242, 0.08);
+  color: var(--stone-light);
+}
+
+.cook_backToPantry__nje7z {
+  padding: 14px 32px;
+  border-radius: var(--radius-sm);
+  background: var(--copper);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.cook_backToPantry__nje7z:hover {
+  background: var(--copper-light);
+}
+
+/* Tap to Start */
+.cook_tapToStart__eq6Ss {
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 28, 26, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  z-index: 50;
+  border-radius: inherit;
+  animation: cook_fadeIn__R_6e_ 0.3s ease;
+}
+
+.cook_tapIcon__HItpl {
+  font-size: 48px;
+  animation: cook_pulse__by0xZ 2s ease-in-out infinite;
+}
+
+.cook_tapChefAvatar__xDNM2 {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--copper);
+  box-shadow: 0 0 0 5px rgba(196, 98, 45, 0.2), 0 8px 32px rgba(0, 0, 0, 0.4);
+  animation: cook_pulse__by0xZ 2s ease-in-out infinite;
+}
+
+.cook_tapChefSwitch__bSuMt {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.cook_tapChefBtn__ouv3l {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  background: rgba(250, 247, 242, 0.08);
+  border: 1px solid rgba(250, 247, 242, 0.1);
+  color: var(--stone);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.cook_tapChefBtn__ouv3l:hover {
+  background: rgba(250, 247, 242, 0.12);
+}
+
+.cook_tapChefBtnActive__mqUC3 {
+  background: rgba(196, 98, 45, 0.15);
+  border-color: var(--copper);
+  color: var(--cream);
+}
+
+.cook_tapChefMini__5sOwM {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@keyframes cook_pulse__by0xZ {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+.cook_tapLabel__oYBmk {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--cream);
+  font-weight: 600;
+}
+
+.cook_tapSub__KKFks {
+  font-size: 14px;
+  color: var(--stone-light);
+}
+
+@keyframes cook_fadeIn__R_6e_ {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes cook_fadeUp__l6Ze6 {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
